@@ -2,7 +2,7 @@
 Github enable to add repository as third party library. The modules are indexed and they could be update by auto-downloading latest commit of the source repository. The following command add submodules to a project
 
 ```
-git subomodule add https://.......
+git submodule add https://.......
 ```
 
 For the ardupilot project :
