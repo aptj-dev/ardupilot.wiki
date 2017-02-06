@@ -34,7 +34,7 @@ Another wildcard enables to escape a single topic level, this is the symbol '+'.
 ```
 
 ### Prevent wildcard and custom management: $
-The '$' prevent to match topics starting with a wildcard. And topics name staring with $ cannot be followed with a '#' or '+' symbol.
+The '$' prevent to match topics starting with a wildcard. A topic's name staring with $ cannot be followed with a '#' or '+' symbol.
 ```
 ✅ #        : does not match with $level
 ✅ $level/# : match all topic starting with $level
