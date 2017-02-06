@@ -10,7 +10,7 @@ For the ardupilot project :
 cd ~/ardupilot/modules
 git submodule add https://github.com/eclipse/paho.mqtt.c
 ```
-A list of the modules attach to the project is stored in the file [.gitmodules](https://github.com/aptj-dev/ardupilot/blob/master/.gitmodules). As of today (02/06/2017), the `gitmodule` file is:
+A list of the modules attach to the project is stored in the file [.gitmodules](https://github.com/aptj-dev/ardupilot/blob/master/.gitmodules). As of today (02/06/2017), the `.gitmodules` file is:
 ```
 [submodule "modules/PX4Firmware"]
         path = modules/PX4Firmware
