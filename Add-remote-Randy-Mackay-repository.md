@@ -5,7 +5,7 @@ First, the repository of Randy should be set as a remote repository:
 ```
 $ git remote add rmackay9 https://github.com/rmackay9/rmackay9-ardupilot.git
 ```
-Then fetch the data from the newly repository.
+Then fetch the data from the newly imported repository.
 ```
 $ git fetch rmackay9
 ```
