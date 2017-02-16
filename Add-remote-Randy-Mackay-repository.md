@@ -1,5 +1,3 @@
-# Play with git branches
-
 ## Add the remote repository
 First, the repository of Randy should be set as a remote repository: 
 ```
