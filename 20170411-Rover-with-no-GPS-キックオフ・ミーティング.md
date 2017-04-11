@@ -1,4 +1,4 @@
-## Rover with no GPS 初回ミーティング
+## Rover with no GPS キックオフ・ミーティング
 ### アジェンダ
 * プロジェクトの概要
 * アーキ検討
