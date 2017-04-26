@@ -7,8 +7,10 @@
 - また、生い茂った葉の下をローバーが走行するため、GPSでの位置計測が困難となります。そのため、レーザーポインターを使用してローバーと実の位置を計測します。
 
 ## 構想の概要
-- ぶどう農園イメージは以下です。
-  - [![実がなる前](img_5462)](https://cloud.githubusercontent.com/assets/3673915/25425472/0f357180-2aa7-11e7-9ab7-1509bbd1e723.JPG)
+- 以下は、対象となるぶどう農園のイメージ画像です。
+  - [![実がなる前の画像](img_5462)](https://cloud.githubusercontent.com/assets/3673915/25425472/0f357180-2aa7-11e7-9ab7-1509bbd1e723.JPG)
+  - [![実がなった画像](img_1665)](https://cloud.githubusercontent.com/assets/3673915/25425917/7d56a20a-2aa8-11e7-8db8-ce2a2fd1c134.JPG)
+
 
 ・ローバーの制御は、OSSのArduPilotを使用して、制御を可能とします。
 	ArduPilotには、キャタピラタイプの制御機能がないため、キャタピラの制御を追加します。
