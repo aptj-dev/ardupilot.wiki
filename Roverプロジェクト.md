@@ -12,7 +12,7 @@
   - [実がなった画像](https://cloud.githubusercontent.com/assets/3673915/25425917/7d56a20a-2aa8-11e7-8db8-ce2a2fd1c134.JPG)
 
 - 以下は、プロジェクトの対象となるぶどう農園のイメージ図です。
-  - [棚のイメージ図](https://github.com/aptj-dev/ardupilot/files/957764/1.pdf)
+  - ![default](https://cloud.githubusercontent.com/assets/3673915/25426742/16e1b08e-2aab-11e7-90b2-dd2aa5f45f1f.png)
 
 
 ・ローバーの制御は、OSSのArduPilotを使用して、制御を可能とします。
