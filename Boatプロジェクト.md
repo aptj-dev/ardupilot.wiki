@@ -15,6 +15,9 @@ http://www.uxvvantage.com/
 
 小石さん、稲川さんと一緒に、ArduPilotにソナーを接続し、ソナーのデータと、GSP情報を足したデータを、MissionPlannerまたは、Web画面で添付の画像と同じ様なものを表示できる開発を行っていきたいと考えています。
 
+## 資料
+- ソナー[DST800](http://www.airmar.com/uploads/brochures/dst800.pdf)
+
 ## 現在の予定
 - 2018年1月 九コンさんと小石さんのシステムを使用して、河川の底を計測
 
